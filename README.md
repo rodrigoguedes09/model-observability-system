@@ -363,7 +363,7 @@ curl http://localhost:8000/api/v1/drift/fraud_detector_v2
 }
 ```
 
-## 📊 API Endpoints
+##  API Endpoints
 
 ### Prediction Logging
 - `POST /api/v1/predictions` - Log a single prediction
@@ -393,7 +393,7 @@ curl http://localhost:8000/api/v1/drift/fraud_detector_v2
 - `GET /health` - Health check
 - `GET /metrics` - Prometheus metrics
 
-## 🔍 Trade-offs & Limitations
+##  Trade-offs & Limitations
 
 ### Current Limitations
 
